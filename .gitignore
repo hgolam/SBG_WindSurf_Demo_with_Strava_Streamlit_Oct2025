@@ -1,0 +1,18 @@
+.venv/
+.secscan-venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Local credentials and secrets
+.env
+.env.*
+str_credentials.env
+original1.str_credentials.env
+
+# Local agent/context notes not intended for source control
+.context/
+
+# Local outputs
+output/
+.secrets.baseline
